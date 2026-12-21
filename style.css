@@ -3,3 +3,6 @@
 .primary svg,.secondary svg,.plain svg{width:20px;height:20px;flex:none}
 
 .reading-filter{border-top:1px solid var(--line);padding-top:12px;margin-top:5px}.reading-filter summary{cursor:pointer;color:var(--green);font-size:14px;font-weight:650;min-height:30px}.reading-filter p{margin:4px 0 9px}.reading-filter .topic{font-size:13px}.source-note{display:block;margin-top:7px}.feedback details p{white-space:pre-line;overflow-wrap:anywhere}.answertext{overflow-wrap:anywhere}
+
+/* V1.3 nested topic and reading selector */
+.selection-hint{font-size:13px;margin:3px 0 10px;line-height:1.45}.topicgroup{border-bottom:1px solid var(--line)}.topicgroup:last-child{border-bottom:0}.topicparent{display:flex;align-items:center;gap:4px}.topicparent .topic{border:0;flex:1;min-width:0}.topic-main{min-height:48px}.topic-sub{display:block;font-size:11px;color:var(--muted);font-weight:400;margin-top:3px}.expand-topic{width:42px;height:44px;flex:none;border:0;border-radius:9px;background:none;color:var(--green);display:grid;place-items:center}.expand-topic svg{width:19px;height:19px}.topic-readings{margin:0 0 8px 23px;padding:0 8px 5px 9px;border-left:2px solid var(--line)}.topic-readings .topic{font-size:13px;min-height:44px;border:0}.reading-hint{font-size:11px;margin:4px 0 2px;line-height:1.45}.topicparent input:indeterminate{accent-color:var(--green)}
